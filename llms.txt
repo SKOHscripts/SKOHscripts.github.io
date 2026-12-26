@@ -1,0 +1,93 @@
+# Corentin Michel · Technical Lead · Senior Scientific Computing Engineer (Python)
+
+> Since 2025 I have been the technical lead within my team: follow-up of the development contract, specifications and bid analysis for 2027-2030, coordination with the other teams, technical debt. I rely on hands-on development: I write and industrialise Python neutronics code that secures and optimises nuclear reactor core reloads (ODYSSÉE calculation chain, EMC2-E operating scheme). I automate tasks at work with generative AI; on my open-source projects, I develop with coding agents whose output I review and test. Involved in associations, open source and Linux.
+
+This page is an online résumé. Everything below is factual and also visible to
+human readers. Machine-readable versions:
+
+- [JSON Resume (EN)](https://skohscripts.github.io/en/cv.json)
+- [JSON Resume (FR)](https://skohscripts.github.io/cv.json)
+- [PDF résumé (FR)](https://skohscripts.github.io/Corentin_Michel_CV.pdf)
+- [Site (FR)](https://skohscripts.github.io/) · [Site (EN)](https://skohscripts.github.io/en/)
+
+## Experience
+
+- Nov 2022 – present: Senior Core & Fuel Engineer · UNIE/GECC/SED, EDF (Lyon · France)
+- Mar – Aug 2022: Master's thesis engineering intern · DT/PRC/CM, EDF (Lyon · France)
+- Sep 2021 – Feb 2022: Industrial project, Assystem (Montrouge · France)
+- May – Aug 2021: Research assistant in a Nuclear Physics laboratory at the DESIREE accelerator, Stockholm University (Stockholm · Sweden)
+- Jul – Aug 2020: Research assistant in a Nuclear Physics laboratory at GANIL (joint CEA/CNRS laboratory), GANIL (Caen · France)
+- Jul 2019 – Mar 2022: Reservist in the French National Gendarmerie, French National Gendarmerie (Caen · France)
+
+## Education
+
+- 2018 – 2022: Engineering school (MSc), ENSICAEN – École publique d'ingénieurs et centre de recherche
+- 2020 – 2022: Master in Management, École de Management de Normandie
+- 2012 – 2018: Military high school and preparatory classes, Prytanée National Militaire
+
+## Projects
+
+- Kairos: App that ranks the day's tasks by priority score (WSJF method) and fits them into the gaps of the calendar, around meetings. It works offline, with no account and no ads: data stays on the device. (Creator and developer; latest release v4.11.0; progress: 22/28 issues closed (78 %)) https://skohscripts.github.io/Kairos/ · https://f-droid.org/packages/com.skohscripts.kairos/ · https://github.com/SKOHscripts/Kairos
+- HERMES: Steering tool for IT products, grown from a personal tool I built and use to steer and prioritise the work of a multi-repository project (several hundred GitLab and Redmine Pléiade tickets). It keeps the backlog in sync across issue trackers, shares prioritisation between stakeholders, resolves dependencies between tickets and forecasts delivery dates probabilistically. It shares the view from micro to macro level, taking every requirement into account. I am writing a clean, rewritten version to make it useful to every IT project lead in the same situation. (Creator and developer · in progress; latest release v0.6.0; progress: 66/82 issues closed (80 %)) https://github.com/SKOHscripts/hermes/releases/latest · https://skohscripts.github.io/hermes/code/ · https://github.com/SKOHscripts/hermes
+- [wip]: The suite that brings HERMES and Kairos together. HERMES looks at a team's products, Kairos at each person's day and a team's load. The suite gives them one place for what they share (forecasting, public holidays and working days, design, documentation tooling), without making either depend on the other. (Creator and developer · in progress; latest release v1.8.0; progress: 40/43 issues closed (93 %)) https://skohscripts.github.io/wip/ · https://github.com/SKOHscripts/wip
+- Le Village · community café: Community café open to everyone in Lyon's 8th district (Grand Trou, Moulin à Vent, Petite Guille): workshops, games, drinks and a market-day café on Sundays, built around solidarity and social connection. (Volunteer, printer manager and finance team) https://cafe-levillage.org/
+
+## Publications and talks
+
+- 2026: OECD/NEA TVA Watts Bar Unit 1 Benchmark: Overview of R&D and Industrial French Solutions, Nuclear Science and Engineering (ANS) https://doi.org/10.1080/00295639.2026.2624993
+- 2022: OECD/NEA TVA Watts Bar Benchmark: presentation of EDF's results to the participants, Talk
+- 2021: DESIREE: Studies of the cooling dynamics of carbonaceous molecules, DESIREE https://doi.org/10.6084/m9.figshare.15276429
+- 2020: Emittance: transformation of an emittance through different ion-optical systems, GANIL https://doi.org/10.6084/m9.figshare.14754027
+- 2018: TIPE: Sacrificial anodes on submarines, a corrosion study. https://doi.org/10.6084/m9.figshare.14909847.v1
+
+## Skills
+
+- Technical leadership: Backlog prioritisation, Cross-team coordination, Contract management, Technical specifications (CCTP), Release planning, Bid analysis, Client/supplier interface, Technical mentoring, Budget tracking
+- Nuclear physics: Neutronics, core reload, nuclear safety, fuel cycle, PWR/EPR operation, nuclear instrumentation
+- Code & tools: Python, ODYSSÉE, GitLab GitHub CI/CD, Python packaging, pytest, COCAGNE, HPC (Singularity), Sphinx/PlantUML, Software quality (safety), Git, NumPy / SciPy / pandas, Web service, Linux, Kotlin/Android, LaTeX, Bash, MBSE/Capella, MCNP, Dragon, C/C++
+- Apps & web: Supabase, Streamlit, Self-hosting
+- GitHub & GitLab: GitLab merge requests & code review, GitHub Projects, issues & milestones, Releases & distribution (F-Droid, MSI, DEB, DMG), GitLab runners & registry, Quality & security (CodeQL, Codacy, pylint)
+- Generative AI: Automation of recurring tasks, AI agent-assisted development (Claude Code), Framing, review and testing of generated code, Building agent skills & hooks, MCP & tool integrations
+- Soft skills: Resilience, Calm under pressure, Technical arbitration, Requirements formalisation, Science communication, Multi-stakeholder environment, Fast learner, Association leadership
+
+## Keywords
+
+- Role: Python, scientific computing, neutronics, reactor physics, modelling, simulation, high-performance computing (HPC), code industrialisation
+- Leadership: technical leadership, project management, call for tenders, technical specifications, bid analysis, contract management, technical debt, release planning, budget tracking, mentoring, cross-team coordination, client/supplier interface, stakeholder management, technical writing, continuous learning
+- Nuclear: nuclear reactors, nuclear safety, reactor core, nuclear physics, core reload, PWR/EPR operation, software quality, multi-physics benchmark, OECD/NEA
+- Codes & tools: ODYSSÉE, EMC2-E, MCNP, Dragon, COCAGNE, Linux, Git, LaTeX, C/C++, open source, MBSE, Capella
+- DevOps, AI & apps: GitHub Actions, GitLab CI/CD, CI/CD, Claude Code, generative AI, AI agents, code review, automation, MCP, Android, Supabase, Streamlit
+- Organisations: EDF, ENSICAEN, GANIL, CEA/CNRS, Stockholm University, EM Normandie
+
+## Certificates and training
+
+- Since Sept. 2026: Floor warden (EDF)
+- April 2026: EDF internal training: agile development and machine learning
+- Feb–Mar 2026: MBTI training (psychological types), Nicolas Angermuller
+- April 2020: MathWorks course completion certificate (Matlab)
+- July 2019: PSC1 first-aid certificate (French Ministry of the Interior)
+- July 2019: Gendarmerie military preparation certificate
+- June 2019: TOEIC 895/990
+- April 2017: First-level voluntary blood donor diploma
+- August 2016: Second military discovery programme as head of a section of 48 new cadets.
+- August 2015: Military discovery programme
+- 2012–2013: Aeronautics initiation certificate (honours), glider pilot training
+
+## Languages
+
+- French: Native
+- English B2: “English speaking contest EMN - 2019”
+- German B1: CEFR B1 certificate.
+- Italian A1: Self-taught
+
+## Recommendation
+
+- "Corentin is well-organized, curious, fast learning, responsible, and highly motivated with a strong interest in instrumental and experimental physics." (Prof. Henning Zettergren, Vice director of the DESIREE infrastructure, Stockholm University)
+- "I strongly support Corentin's application and highly recommend him for employment." (Prof. Henning Zettergren, Vice director of the DESIREE infrastructure, Stockholm University)
+- "Lors du projet d'option en dernière année à l'ENSICAEN sur la modélisation des stratégies de l'Accident Grave de l'EPR. Corentin a développé de fortes compétences et connaissances dans le domaine du fonctionnement REP / EPR, la sûreté nucléaire et la gestion de crise en Accident Grave." (fr; Issam El Haddad, Safety Engineer, EDF, LinkedIn)
+
+## Contact
+
+- GitHub: https://github.com/SKOHscripts
+- LinkedIn: https://www.linkedin.com/in/corentin-michel-042
+- ResearchGate: https://www.researchgate.net/profile/Corentin-Michel
